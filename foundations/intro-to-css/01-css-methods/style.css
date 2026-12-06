@@ -1,0 +1,13 @@
+
+/* Add this div for the EXTERNAL METHOD CSS. Then add the link in the index.html file 
+under the <head> section for the External CSS Method */
+
+div {
+    background-color: red;
+    color: white,
+    font size: 32px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
